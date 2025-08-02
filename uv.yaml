@@ -1,0 +1,17 @@
+name: project_performance_agent
+services:
+  agent-service:
+    run: python app/agents/my_agent.py
+    description: |
+      This service runs the ProjectHelperAgent using OpenAI Agents SDK.
+    env:
+      - OPENAI_API_KEY=${OPENAI_API_KEY}  # Assuming you set it in your .env file
+
+  gradio-ui:
+    run: python app/ui/gradio_app.py
+    description: |
+      This service runs the Gradio-based Project Performance Analyzer UI using Gemini Flash.
+    env:
+      - GEMINI_API_KEY=${GEMINI_API_KEY}  # Your Gemini Flash API key from .env
+    ports:
+      - 7860  # Default Gradio port exposed for local or public access when using share=True

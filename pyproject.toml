@@ -1,0 +1,13 @@
+[project]
+name = "pm-analyst-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "gradio>=5.29.0",
+    "openai>=1.78.0",
+    "openai-agents>=0.0.14",
+    "pandas",
+    "python-dotenv",
+]
